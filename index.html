@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Photo Gallery</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+     <style>
+        body {
+    font-family: Arial;
+    background-color: #f8fafc;
+    margin: 0;
+}
+
+header {
+    background-color: #7c3aed;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    width: 80%;
+    margin: 20px auto;
+}
+
+.photo {
+    background-color: #ddd6fe;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #7c3aed;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+     </style>
+</head>
+<body>
+
+<header>
+    <h1>My Photo Gallery</h1>
+    <p>Beautiful moments captured</p>
+</header>
+
+<section class="gallery">
+    <div class="photo">Photo 1</div>
+    <div class="photo">Photo 2</div>
+    <div class="photo">Photo 3</div>
+    <div class="photo">Photo 4</div>
+    <div class="photo">Photo 5</div>
+    <div class="photo">Photo 6</div>
+</section>
+
+<footer>
+    <p>© 2025 My Gallery</p>
+</footer>
+
+</body>
+</html>
